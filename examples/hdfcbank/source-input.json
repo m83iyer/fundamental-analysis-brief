@@ -2,18 +2,18 @@
   "as_of_requested": null,
   "beta": 0.394,
   "company_name": "HDFC Bank Limited",
-  "current_price": 795.9000244140625,
-  "fetched_at": "2026-11-09T06:39:54+00:00",
+  "current_price": 816.6500244140625,
+  "fetched_at": "2026-11-16T06:47:14+00:00",
   "industry": "Banks - Regional",
   "market_history": {
     "currency": "INR",
     "display_ticker": "HDFCBANK",
     "exchange": "NSE",
-    "fetched_at": "2026-11-09T06:39:54+00:00",
+    "fetched_at": "2026-11-16T06:47:14+00:00",
     "market": "in",
     "points": [
       {
-        "adjusted_close": 669.146851,
+        "adjusted_close": 669.146912,
         "date": "2020-12-01"
       },
       {
@@ -21,7 +21,7 @@
         "date": "2021-01-01"
       },
       {
-        "adjusted_close": 714.849915,
+        "adjusted_close": 714.849854,
         "date": "2021-02-01"
       },
       {
@@ -29,7 +29,7 @@
         "date": "2021-03-01"
       },
       {
-        "adjusted_close": 657.965759,
+        "adjusted_close": 657.965698,
         "date": "2021-04-01"
       },
       {
@@ -45,11 +45,11 @@
         "date": "2021-07-01"
       },
       {
-        "adjusted_close": 739.935059,
+        "adjusted_close": 739.93512,
         "date": "2021-08-01"
       },
       {
-        "adjusted_close": 746.275024,
+        "adjusted_close": 746.275085,
         "date": "2021-09-01"
       },
       {
@@ -61,15 +61,15 @@
         "date": "2021-11-01"
       },
       {
-        "adjusted_close": 692.209412,
+        "adjusted_close": 692.209351,
         "date": "2021-12-01"
       },
       {
-        "adjusted_close": 695.157104,
+        "adjusted_close": 695.157227,
         "date": "2022-01-01"
       },
       {
-        "adjusted_close": 667.340515,
+        "adjusted_close": 667.340576,
         "date": "2022-02-01"
       },
       {
@@ -77,7 +77,7 @@
         "date": "2022-03-01"
       },
       {
-        "adjusted_close": 647.852478,
+        "adjusted_close": 647.852539,
         "date": "2022-04-01"
       },
       {
@@ -97,7 +97,7 @@
         "date": "2022-08-01"
       },
       {
-        "adjusted_close": 672.780334,
+        "adjusted_close": 672.780396,
         "date": "2022-09-01"
       },
       {
@@ -105,7 +105,7 @@
         "date": "2022-10-01"
       },
       {
-        "adjusted_close": 761.342041,
+        "adjusted_close": 761.342102,
         "date": "2022-11-01"
       },
       {
@@ -113,7 +113,7 @@
         "date": "2022-12-01"
       },
       {
-        "adjusted_close": 758.999084,
+        "adjusted_close": 758.999146,
         "date": "2023-01-01"
       },
       {
@@ -121,15 +121,15 @@
         "date": "2023-02-01"
       },
       {
-        "adjusted_close": 761.862854,
+        "adjusted_close": 761.862793,
         "date": "2023-03-01"
       },
       {
-        "adjusted_close": 798.806885,
+        "adjusted_close": 798.806824,
         "date": "2023-04-01"
       },
       {
-        "adjusted_close": 771.222107,
+        "adjusted_close": 771.222168,
         "date": "2023-05-01"
       },
       {
@@ -145,11 +145,11 @@
         "date": "2023-08-01"
       },
       {
-        "adjusted_close": 730.742371,
+        "adjusted_close": 730.74231,
         "date": "2023-09-01"
       },
       {
-        "adjusted_close": 706.89978,
+        "adjusted_close": 706.899841,
         "date": "2023-10-01"
       },
       {
@@ -177,7 +177,7 @@
         "date": "2024-04-01"
       },
       {
-        "adjusted_close": 743.26886,
+        "adjusted_close": 743.268799,
         "date": "2024-05-01"
       },
       {
@@ -185,7 +185,7 @@
         "date": "2024-06-01"
       },
       {
-        "adjusted_close": 784.13147,
+        "adjusted_close": 784.131531,
         "date": "2024-07-01"
       },
       {
@@ -201,7 +201,7 @@
         "date": "2024-10-01"
       },
       {
-        "adjusted_close": 871.63208,
+        "adjusted_close": 871.632019,
         "date": "2024-11-01"
       },
       {
@@ -213,7 +213,7 @@
         "date": "2025-01-01"
       },
       {
-        "adjusted_close": 840.74231,
+        "adjusted_close": 840.742371,
         "date": "2025-02-01"
       },
       {
@@ -297,7 +297,7 @@
         "date": "2026-10-01"
       },
       {
-        "adjusted_close": 795.900024,
+        "adjusted_close": 816.650024,
         "date": "2026-11-01"
       }
     ],
@@ -308,7 +308,7 @@
   },
   "price_basis": "latest_adjusted_close",
   "price_mode": "live",
-  "quote_date": "2026-11-09",
+  "quote_date": "2026-11-16",
   "sector": "Financial Services",
   "source": "Yahoo Finance via yfinance",
   "source_url": "https://finance.yahoo.com/quote/HDFCBANK.NS",
