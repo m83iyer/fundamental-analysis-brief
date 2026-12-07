@@ -1,35 +1,31 @@
 {
   "as_of_requested": null,
-  "beta": 0.394,
+  "beta": 0.343,
   "company_name": "HDFC Bank Limited",
-  "current_price": 865.9500122070312,
-  "fetched_at": "2026-11-30T06:44:52+00:00",
+  "current_price": 862.7000122070312,
+  "fetched_at": "2026-12-07T06:44:09+00:00",
   "industry": "Banks - Regional",
   "market_history": {
     "currency": "INR",
     "display_ticker": "HDFCBANK",
     "exchange": "NSE",
-    "fetched_at": "2026-11-30T06:44:52+00:00",
+    "fetched_at": "2026-12-07T06:44:09+00:00",
     "market": "in",
     "points": [
-      {
-        "adjusted_close": 669.146851,
-        "date": "2020-12-01"
-      },
       {
         "adjusted_close": 647.809448,
         "date": "2021-01-01"
       },
       {
-        "adjusted_close": 714.849854,
+        "adjusted_close": 714.849976,
         "date": "2021-02-01"
       },
       {
-        "adjusted_close": 695.865234,
+        "adjusted_close": 695.865295,
         "date": "2021-03-01"
       },
       {
-        "adjusted_close": 657.965698,
+        "adjusted_close": 657.965759,
         "date": "2021-04-01"
       },
       {
@@ -45,7 +41,7 @@
         "date": "2021-07-01"
       },
       {
-        "adjusted_close": 739.93512,
+        "adjusted_close": 739.935181,
         "date": "2021-08-01"
       },
       {
@@ -53,7 +49,7 @@
         "date": "2021-09-01"
       },
       {
-        "adjusted_close": 740.613464,
+        "adjusted_close": 740.613525,
         "date": "2021-10-01"
       },
       {
@@ -61,23 +57,23 @@
         "date": "2021-11-01"
       },
       {
-        "adjusted_close": 692.209473,
+        "adjusted_close": 692.20929,
         "date": "2021-12-01"
       },
       {
-        "adjusted_close": 695.157227,
+        "adjusted_close": 695.157104,
         "date": "2022-01-01"
       },
       {
-        "adjusted_close": 667.340515,
+        "adjusted_close": 667.340576,
         "date": "2022-02-01"
       },
       {
-        "adjusted_close": 687.974915,
+        "adjusted_close": 687.974854,
         "date": "2022-03-01"
       },
       {
-        "adjusted_close": 647.852539,
+        "adjusted_close": 647.8526,
         "date": "2022-04-01"
       },
       {
@@ -89,7 +85,7 @@
         "date": "2022-06-01"
       },
       {
-        "adjusted_close": 678.862671,
+        "adjusted_close": 678.862793,
         "date": "2022-07-01"
       },
       {
@@ -97,23 +93,23 @@
         "date": "2022-08-01"
       },
       {
-        "adjusted_close": 672.780396,
+        "adjusted_close": 672.780334,
         "date": "2022-09-01"
       },
       {
-        "adjusted_close": 708.446411,
+        "adjusted_close": 708.446472,
         "date": "2022-10-01"
       },
       {
-        "adjusted_close": 761.342102,
+        "adjusted_close": 761.342041,
         "date": "2022-11-01"
       },
       {
-        "adjusted_close": 770.666809,
+        "adjusted_close": 770.66687,
         "date": "2022-12-01"
       },
       {
-        "adjusted_close": 758.999146,
+        "adjusted_close": 758.999084,
         "date": "2023-01-01"
       },
       {
@@ -121,7 +117,7 @@
         "date": "2023-02-01"
       },
       {
-        "adjusted_close": 761.862793,
+        "adjusted_close": 761.862854,
         "date": "2023-03-01"
       },
       {
@@ -141,7 +137,7 @@
         "date": "2023-07-01"
       },
       {
-        "adjusted_close": 752.358704,
+        "adjusted_close": 752.358643,
         "date": "2023-08-01"
       },
       {
@@ -161,15 +157,15 @@
         "date": "2023-12-01"
       },
       {
-        "adjusted_close": 700.221008,
+        "adjusted_close": 700.220947,
         "date": "2024-01-01"
       },
       {
-        "adjusted_close": 671.901978,
+        "adjusted_close": 671.901855,
         "date": "2024-02-01"
       },
       {
-        "adjusted_close": 693.207031,
+        "adjusted_close": 693.20697,
         "date": "2024-03-01"
       },
       {
@@ -181,11 +177,11 @@
         "date": "2024-05-01"
       },
       {
-        "adjusted_close": 817.156555,
+        "adjusted_close": 817.156494,
         "date": "2024-06-01"
       },
       {
-        "adjusted_close": 784.131531,
+        "adjusted_close": 784.13147,
         "date": "2024-07-01"
       },
       {
@@ -197,7 +193,7 @@
         "date": "2024-09-01"
       },
       {
-        "adjusted_close": 842.343811,
+        "adjusted_close": 842.343872,
         "date": "2024-10-01"
       },
       {
@@ -205,7 +201,7 @@
         "date": "2024-11-01"
       },
       {
-        "adjusted_close": 860.372925,
+        "adjusted_close": 860.372864,
         "date": "2024-12-01"
       },
       {
@@ -217,7 +213,7 @@
         "date": "2025-02-01"
       },
       {
-        "adjusted_close": 887.234497,
+        "adjusted_close": 887.234558,
         "date": "2025-03-01"
       },
       {
@@ -225,7 +221,7 @@
         "date": "2025-04-01"
       },
       {
-        "adjusted_close": 943.869629,
+        "adjusted_close": 943.86969,
         "date": "2025-05-01"
       },
       {
@@ -297,8 +293,12 @@
         "date": "2026-10-01"
       },
       {
-        "adjusted_close": 865.950012,
+        "adjusted_close": 874.299988,
         "date": "2026-11-01"
+      },
+      {
+        "adjusted_close": 862.700012,
+        "date": "2026-12-01"
       }
     ],
     "schema_version": 1,
@@ -308,7 +308,7 @@
   },
   "price_basis": "latest_adjusted_close",
   "price_mode": "live",
-  "quote_date": "2026-11-30",
+  "quote_date": "2026-12-07",
   "sector": "Financial Services",
   "source": "Yahoo Finance via yfinance",
   "source_url": "https://finance.yahoo.com/quote/HDFCBANK.NS",
@@ -323,7 +323,7 @@
       "current_liabilities": null,
       "da": 23489700000.0,
       "ebitda": null,
-      "eps_diluted": 88.68,
+      "eps_diluted": null,
       "equity": 2912200700000.0,
       "gross_profit": null,
       "interest_expense": 775538200000.0,
@@ -334,7 +334,7 @@
       "period_end": "2023-03-31",
       "pretax_income": 662381800000.0,
       "revenue": 1205375000000.0,
-      "shares": 5587173328.0,
+      "shares": 11159485572.0,
       "st_borrowings": 1089897500000.0,
       "tax": 166117400000.0,
       "total_assets": 25755624000000.0,
@@ -352,7 +352,7 @@
       "current_liabilities": null,
       "da": 52348300000.0,
       "ebitda": null,
-      "eps_diluted": 44.16,
+      "eps_diluted": null,
       "equity": 6947327400000.0,
       "gross_profit": null,
       "interest_expense": 1533922800000.0,
@@ -363,7 +363,7 @@
       "period_end": "2024-03-31",
       "pretax_income": 705459000000.0,
       "revenue": 1986934300000.0,
-      "shares": 7107452428.0,
+      "shares": 15193797254.0,
       "st_borrowings": 1313737100000.0,
       "tax": 77827100000.0,
       "total_assets": 44118573000000.0,
@@ -381,7 +381,7 @@
       "current_liabilities": null,
       "da": 63021300000.0,
       "ebitda": null,
-      "eps_diluted": 44.82,
+      "eps_diluted": null,
       "equity": 7676891400000.0,
       "gross_profit": null,
       "interest_expense": 1823477000000.0,
@@ -392,7 +392,7 @@
       "period_end": "2025-03-31",
       "pretax_income": 861546200000.0,
       "revenue": 2371508200000.0,
-      "shares": 15318868212.0,
+      "shares": 15304409210.0,
       "st_borrowings": 1306013100000.0,
       "tax": 175014900000.0,
       "total_assets": 48187671100000.0,
@@ -410,7 +410,7 @@
       "current_liabilities": null,
       "da": 61832300000.0,
       "ebitda": null,
-      "eps_diluted": 45.75,
+      "eps_diluted": null,
       "equity": 8167395600000.0,
       "gross_profit": null,
       "interest_expense": 1860495500000.0,
@@ -421,7 +421,7 @@
       "period_end": "2026-03-31",
       "pretax_income": 939027900000.0,
       "revenue": 2495617500000.0,
-      "shares": 15406371571.0,
+      "shares": 15393260762.0,
       "st_borrowings": 1349648400000.0,
       "tax": 211931500000.0,
       "total_assets": 52621193200000.0,
