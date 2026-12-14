@@ -2,7 +2,7 @@
   "currency": "INR",
   "display_ticker": "HDFCBANK",
   "exchange": "NSE",
-  "fetched_at": "2026-12-07T06:44:09+00:00",
+  "fetched_at": "2026-12-14T06:51:52+00:00",
   "market": "in",
   "points": [
     {
@@ -10,11 +10,11 @@
       "date": "2021-01-01"
     },
     {
-      "adjusted_close": 714.849976,
+      "adjusted_close": 714.849915,
       "date": "2021-02-01"
     },
     {
-      "adjusted_close": 695.865295,
+      "adjusted_close": 695.865234,
       "date": "2021-03-01"
     },
     {
@@ -22,7 +22,7 @@
       "date": "2021-04-01"
     },
     {
-      "adjusted_close": 706.207825,
+      "adjusted_close": 706.207886,
       "date": "2021-05-01"
     },
     {
@@ -34,27 +34,27 @@
       "date": "2021-07-01"
     },
     {
-      "adjusted_close": 739.935181,
+      "adjusted_close": 739.934998,
       "date": "2021-08-01"
     },
     {
-      "adjusted_close": 746.275024,
+      "adjusted_close": 746.274963,
       "date": "2021-09-01"
     },
     {
-      "adjusted_close": 740.613525,
+      "adjusted_close": 740.613464,
       "date": "2021-10-01"
     },
     {
-      "adjusted_close": 698.830139,
+      "adjusted_close": 698.8302,
       "date": "2021-11-01"
     },
     {
-      "adjusted_close": 692.20929,
+      "adjusted_close": 692.209412,
       "date": "2021-12-01"
     },
     {
-      "adjusted_close": 695.157104,
+      "adjusted_close": 695.157166,
       "date": "2022-01-01"
     },
     {
@@ -66,7 +66,7 @@
       "date": "2022-03-01"
     },
     {
-      "adjusted_close": 647.8526,
+      "adjusted_close": 647.852539,
       "date": "2022-04-01"
     },
     {
@@ -78,11 +78,11 @@
       "date": "2022-06-01"
     },
     {
-      "adjusted_close": 678.862793,
+      "adjusted_close": 678.862732,
       "date": "2022-07-01"
     },
     {
-      "adjusted_close": 703.429016,
+      "adjusted_close": 703.429077,
       "date": "2022-08-01"
     },
     {
@@ -106,7 +106,7 @@
       "date": "2023-01-01"
     },
     {
-      "adjusted_close": 757.153015,
+      "adjusted_close": 757.153137,
       "date": "2023-02-01"
     },
     {
@@ -118,19 +118,19 @@
       "date": "2023-04-01"
     },
     {
-      "adjusted_close": 771.222168,
+      "adjusted_close": 771.222107,
       "date": "2023-05-01"
     },
     {
-      "adjusted_close": 814.574524,
+      "adjusted_close": 814.574585,
       "date": "2023-06-01"
     },
     {
-      "adjusted_close": 790.540344,
+      "adjusted_close": 790.540405,
       "date": "2023-07-01"
     },
     {
-      "adjusted_close": 752.358643,
+      "adjusted_close": 752.358704,
       "date": "2023-08-01"
     },
     {
@@ -150,27 +150,27 @@
       "date": "2023-12-01"
     },
     {
-      "adjusted_close": 700.220947,
+      "adjusted_close": 700.221008,
       "date": "2024-01-01"
     },
     {
-      "adjusted_close": 671.901855,
+      "adjusted_close": 671.901917,
       "date": "2024-02-01"
     },
     {
-      "adjusted_close": 693.20697,
+      "adjusted_close": 693.207031,
       "date": "2024-03-01"
     },
     {
-      "adjusted_close": 727.773987,
+      "adjusted_close": 727.774048,
       "date": "2024-04-01"
     },
     {
-      "adjusted_close": 743.268799,
+      "adjusted_close": 743.26886,
       "date": "2024-05-01"
     },
     {
-      "adjusted_close": 817.156494,
+      "adjusted_close": 817.156555,
       "date": "2024-06-01"
     },
     {
@@ -186,15 +186,15 @@
       "date": "2024-09-01"
     },
     {
-      "adjusted_close": 842.343872,
+      "adjusted_close": 842.343811,
       "date": "2024-10-01"
     },
     {
-      "adjusted_close": 871.632019,
+      "adjusted_close": 871.63208,
       "date": "2024-11-01"
     },
     {
-      "adjusted_close": 860.372864,
+      "adjusted_close": 860.372925,
       "date": "2024-12-01"
     },
     {
@@ -202,7 +202,7 @@
       "date": "2025-01-01"
     },
     {
-      "adjusted_close": 840.742371,
+      "adjusted_close": 840.74231,
       "date": "2025-02-01"
     },
     {
@@ -214,7 +214,7 @@
       "date": "2025-04-01"
     },
     {
-      "adjusted_close": 943.86969,
+      "adjusted_close": 943.869629,
       "date": "2025-05-01"
     },
     {
@@ -290,7 +290,7 @@
       "date": "2026-11-01"
     },
     {
-      "adjusted_close": 862.700012,
+      "adjusted_close": 866.700012,
       "date": "2026-12-01"
     }
   ],
